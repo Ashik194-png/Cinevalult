@@ -1,0 +1,6 @@
+{
+  "version": "2.5.0",
+  "schemaVersion": 2,
+  "releasedAt": "2026-12-27T16:45:00+05:30",
+  "summary": "Installable PWA, Service Worker auto-update lifecycle, and protected user-data migrations."
+}
